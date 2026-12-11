@@ -1,273 +1,597 @@
 <div align="center">
 
+<!-- ═══════════════════ HERO / IDENTITY ═══════════════════ -->
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2800&pause=900&color=E30613&center=true&vCenter=true&width=750&height=30&lines=PORTFOLIO+%2F+ENGINEERING+%2F+2026;ARTIFICIAL+INTELLIGENCE+%2F+FULL+STACK;DESIGNING+SYSTEMS.+BUILDING+THE+FUTURE." alt="Introduction"/>
+
+<br/>
+
+# KARAN<br/>PRAJAPATI<span style="color:#E30613">.</span>
+
+### ENGINEER / CREATOR / PROBLEM SOLVER
+
+**AI / ML ENGINEER** &nbsp;·&nbsp; **MERN DEVELOPER** &nbsp;·&nbsp; **JAVA DSA**
+
+<br/>
+
 <a href="https://karanxnandkishore01.github.io/K1Prajapati/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=14&duration=3000&pause=1000&color=E30613&center=true&vCenter=true&width=700&height=24&lines=PORTFOLIO+%2F+PROFILE+%2F+2026;INDIA+%2F+OPEN+TO+WORK;AI+%C2%B7+MERN+%C2%B7+DSA" alt="Portfolio / Profile / 2026" />
+<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-E30613?style=for-the-badge&labelColor=000000" alt="Portfolio"/>
 </a>
-
-# KARAN<br/>PRAJAPATI.
-
-**I am an &nbsp;AI/ML Engineer &nbsp;·&nbsp; MERN Developer &nbsp;·&nbsp; DSA Problem Solver &nbsp;·&nbsp; Creator**
-
-<a href="https://github.com/KaranXNandkishore01">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=900&color=E30613&center=true&vCenter=true&width=820&height=40&lines=Building+intelligent+systems+that+ship.;Machine+intelligence+%C3%97+full-stack+engineering.;Open+to+internships+and+collaborations." alt="Typing animation" />
+<a href="mailto:karanpraja6@gmail.com">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-000000?style=for-the-badge&labelColor=000000" alt="Contact"/>
 </a>
-
-<img src="https://img.shields.io/badge/%E2%97%8F%20OPEN%20TO%20INTERNSHIPS-E30613?style=for-the-badge&labelColor=000000" alt="Open to internships" />
 
 <br/><br/>
 
-<a href="https://karanxnandkishore01.github.io/K1Prajapati/"><img src="https://img.shields.io/badge/VISIT%20THE%20LIVE%20SITE%20%E2%86%92-E30613?style=for-the-badge&labelColor=000000" alt="Visit the live site" /></a>
+<img src="https://img.shields.io/badge/●-OPEN%20TO%20INTERNSHIPS-E30613?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/BASED%20IN-INDIA-000000?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=KaranXNandkishore01&label=PROFILE%20VIEWS&color=E30613&style=flat-square&labelColor=000000"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=KaranXNandkishore01&label=PROFILE+VIEWS&color=E30613&style=flat-square&labelColor=000000" />
-<img src="https://img.shields.io/github/followers/KaranXNandkishore01?label=FOLLOWERS&style=flat-square&color=E30613&labelColor=000000" />
+**01 —  AI INTELLIGENCE** &nbsp; / &nbsp; **02 — WEB ENGINEERING** &nbsp; / &nbsp; **03 — CREATIVE TECHNOLOGY**
+
 </div>
-
-<br/>
 
 ---
 
 <div align="center">
 
-`PYTHON` &nbsp;●&nbsp; `TENSORFLOW` &nbsp;●&nbsp; `REACT` &nbsp;●&nbsp; `NODE.JS` &nbsp;●&nbsp; `MONGODB` &nbsp;●&nbsp; `JAVA` &nbsp;●&nbsp; `DSA` &nbsp;●&nbsp; `MACHINE LEARNING` &nbsp;●&nbsp; `EXPRESS` &nbsp;●&nbsp; `TYPESCRIPT` &nbsp;●&nbsp; `AWS` &nbsp;●&nbsp; `FIGMA`
+# THE INTERSECTION.
+
+### MACHINE INTELLIGENCE × SOFTWARE ENGINEERING × DESIGN
+
+</div>
+
+I am Karan Prajapati, an AI/ML engineer in development, MERN full-stack developer and creative technologist pursuing B.Tech in Artificial Intelligence & Machine Learning.
+
+I enjoy transforming complex ideas into practical software — from machine learning systems and intelligent automation to full-stack platforms and digital experiences.
+
+I believe technology should not only work. It should solve something meaningful.
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 / WHAT I DO**
+
+- Artificial Intelligence
+- Machine Learning
+- Full Stack Development
+- Data Structures & Algorithms
+- Creative & Visual Design
+
+</td>
+<td width="50%" valign="top">
+
+**02 / WHAT I'M EXPLORING**
+
+- Deep Learning
+- Large Language Models
+- Retrieval-Augmented Generation
+- MLOps
+- System Design
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h2>03</h2>
+<sub>CORE DISCIPLINES</sub>
+</td>
+<td align="center" width="25%">
+<h2>12</h2>
+<sub>PLATFORMS</sub>
+</td>
+<td align="center" width="25%">
+<h2>02</h2>
+<sub>ACTIVE PROJECTS</sub>
+</td>
+<td align="center" width="25%">
+<h2>2026</h2>
+<sub>BUILD IN PUBLIC</sub>
+</td>
+</tr>
+</table>
+
+> **THINK. ENGINEER. CREATE.**
+>
+> The best machine learning model is the one that ships. The best code solves real problems.
+
+---
+
+<div align="center">
+
+# 01 / SELECTED PROJECTS
+
+`IDEAS → ARCHITECTURE → DEVELOPMENT → EXECUTION`
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT%2001-ACTIVE-E30613?style=for-the-badge&labelColor=000000"/>
+
+# THE BUG MINER<span style="color:#E30613">.</span>
+
+**AI-POWERED BUG TRACKING & MINING**
+
+A system designed to introduce machine intelligence into software bug management.
+
+**CORE OBJECTIVES**
+
+- Automated bug classification
+- Duplicate report detection
+- Severity prediction
+- Automatic issue tagging
+- Centralized bug dashboard
+
+**TECHNOLOGY**
+
+`Python` `TensorFlow` `MERN` `REST API`
+
+**ROLE**
+
+Solo Architect / Full Stack Developer / ML Engineer
+
+<br/>
+
+[**COLLABORATE ↗**](mailto:karanpraja6@gmail.com?subject=The%20Bug%20Miner)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT%2002-IN%20PROGRESS-000000?style=for-the-badge&labelColor=000000"/>
+
+# SCHOOL_ERM<span style="color:#E30613">.</span>
+
+**AI-POWERED SCHOOL MANAGEMENT**
+
+An intelligent school management ecosystem connecting administration, teachers, students and institutional operations.
+
+**CORE OBJECTIVES**
+
+- Centralized school management
+- Intelligent AI assistance
+- Administrative automation
+- Institutional insights
+- Connected academic workflows
+
+**TECHNOLOGY**
+
+`React` `Node.js` `MongoDB` `AI`
+
+**ROLE**
+
+Builder / Full Stack Developer
+
+<br/>
+
+[**DISCUSS PROJECT ↗**](mailto:karanpraja6@gmail.com?subject=School_ERM)
+
+</td>
+</tr>
+</table>
+
+### THE BUG MINER / SYSTEM ARCHITECTURE
+
+```mermaid
+flowchart TD
+    A["BUG REPORTS & LOGS"] --> B["NODE.JS / EXPRESS API"]
+    B --> C[("MONGODB DATABASE")]
+    B --> D["PYTHON ML SERVICE"]
+    D --> E{"CLASSIFICATION"}
+    E --> F["DUPLICATE DETECTION"]
+    E --> G["SEVERITY SCORING"]
+    E --> H["AUTOMATIC TAGGING"]
+    F --> I["REACT DASHBOARD"]
+    G --> I
+    H --> I
+
+    style A fill:#000000,color:#FFFFFF
+    style B fill:#000000,color:#FFFFFF
+    style C fill:#E30613,color:#FFFFFF
+    style D fill:#E30613,color:#FFFFFF
+    style E fill:#000000,color:#FFFFFF
+    style F fill:#FFFFFF,color:#000000,stroke:#E30613
+    style G fill:#FFFFFF,color:#000000,stroke:#E30613
+    style H fill:#FFFFFF,color:#000000,stroke:#E30613
+    style I fill:#E30613,color:#FFFFFF
+```
+
+<sub>CONCEPTUAL ARCHITECTURE / SUBJECT TO IMPLEMENTATION CHANGES</sub>
+
+<div align="right">
+
+[EXPLORE ALL REPOSITORIES ↗](https://github.com/KaranXNandkishore01?tab=repositories)
 
 </div>
 
 ---
 
-## `01` &nbsp; ABOUT
+<div align="center">
 
-### I merge **machine intelligence** with full-stack engineering to build products that matter.
+# 02 / THE TECHNOLOGY
 
-I train models, design APIs, build React interfaces and sharpen my algorithms in Java. Outside of code I make design and video under the name **DayAfterDesk**. Right now I'm building School_ERM and The Bug Miner, and learning LLMs, RAG, MLOps and system design.
+### THE TOOLS BEHIND THE IDEAS.
 
-| | |
-|:--|:--|
-| **ROLES** | AI/ML · MERN · DSA |
-| **LOCATION** | India |
-| **BUILDING** | School_ERM, The Bug Miner |
-| **LEARNING** | LLMs, RAG, MLOps |
-| **OPEN TO** | Internships · Collabs · Freelance |
-| **CONTACT** | [karanpraja6@gmail.com](mailto:karanpraja6@gmail.com) |
-
-<table>
-<tr>
-<td align="center" width="25%"><h2>3</h2><sub>CORE DISCIPLINES</sub></td>
-<td align="center" width="25%"><h2>12</h2><sub>PLATFORMS</sub></td>
-<td align="center" width="25%"><h2>2</h2><sub>PROJECTS IN PROGRESS</sub></td>
-<td align="center" width="25%"><h2>2026</h2><sub>BUILDING IN PUBLIC</sub></td>
-</tr>
-</table>
-
-<p align="right"><a href="#">↑ top</a></p>
-
----
-
-## `02` &nbsp; SELECTED WORK
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 &nbsp;/&nbsp; ACTIVE**
-## The Bug Miner
+### 01 — ARTIFICIAL INTELLIGENCE
 
-An AI-powered bug tracking and mining system. Detects duplicates, scores severity and tags reports automatically.
+![Python](https://img.shields.io/badge/PYTHON-000000?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TENSORFLOW-E30613?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-000000?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-E30613?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-000000?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/JUPYTER-E30613?style=flat-square&logo=jupyter&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-000000?style=flat-square&logo=huggingface&logoColor=white)
+![Kaggle](https://img.shields.io/badge/KAGGLE-E30613?style=flat-square&logo=kaggle&logoColor=white)
 
-`Python` `TensorFlow` `MERN` `REST`
+### 02 — FULL STACK DEVELOPMENT
 
-Solo architect, full stack and ML engineer. **Contributors welcome.**
-
-[**Collaborate ↗**](mailto:karanpraja6@gmail.com?subject=The%20Bug%20Miner)
-
-</td>
-<td width="50%" valign="top">
-
-**02 &nbsp;/&nbsp; IN PROGRESS**
-## School_ERM
-
-An AI-powered school management and ERM platform focused on automation, insight and a clean experience for staff and students.
-
-`React` `Node` `MongoDB` `AI`
-
-Full stack builder. **Feedback welcome.**
-
-[**Discuss ↗**](mailto:karanpraja6@gmail.com?subject=School_ERM)
-
-</td>
-</tr>
-</table>
-
-**The Bug Miner: planned architecture**
-
-| 01 | | 02 | | 03 | | 04 | | 05 |
-|:--:|:-:|:--:|:-:|:--:|:-:|:--:|:-:|:--:|
-| Bug reports + logs | → | Node + Express API | → | Python ML service | → | Classify · Dedupe · Score | → | React dashboard |
-
-<p align="right"><a href="#">↑ top</a></p>
-
----
-
-## `03` &nbsp; CAPABILITIES
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**AI**
-
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-000000?style=flat-square&logo=jupyter&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=flat-square&logo=huggingface&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-000000?style=flat-square&logo=kaggle&logoColor=white)
-
-**WEB**
-
-![React](https://img.shields.io/badge/React-E30613?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-E30613?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-E30613?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-E30613?style=flat-square&logo=mongodb&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-E30613?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-E30613?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/REACT-E30613?style=flat-square&logo=react&logoColor=white)
+![Node](https://img.shields.io/badge/NODE.JS-000000?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/EXPRESS-E30613?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-000000?style=flat-square&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-E30613?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-000000?style=flat-square&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E30613?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-E30613?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-**CORE**
+### 03 — PROGRAMMING & ALGORITHMS
 
-![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-E30613?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white)
 
-**CLOUD AND TOOLS**
+**FOCUS AREAS**
 
-![AWS](https://img.shields.io/badge/AWS-E30613?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-E30613?style=flat-square&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-E30613?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E30613?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-E30613?style=flat-square&logo=github&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-E30613?style=flat-square&logo=gnubash&logoColor=white)
+- Arrays & Strings
+- Trees & Graphs
+- Dynamic Programming
+- Problem Solving
 
-**DESIGN**
+### 04 — CLOUD & DEVELOPMENT
 
-![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-000000?style=flat-square&logo=framer&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-000000?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/AZURE-E30613?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GOOGLE_CLOUD-000000?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-E30613?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)
+![Bash](https://img.shields.io/badge/BASH-E30613?style=flat-square&logo=gnubash&logoColor=white)
+
+### 05 — DESIGN
+
+![Figma](https://img.shields.io/badge/FIGMA-000000?style=flat-square&logo=figma&logoColor=white)
+![Framer](https://img.shields.io/badge/FRAMER-E30613?style=flat-square&logo=framer&logoColor=white)
 
 </td>
 </tr>
 </table>
+
+### TECHNOLOGY ICONOGRAPHY
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,pandas,numpy,jupyter,react,nodejs,express,mongodb,js,ts,java,cpp,aws,azure,gcp,git,figma&theme=light&perline=10" alt="Technology icons"/>
+
+</div>
+
+### SELF-ASSESSMENT / CURRENT PROFICIENCY
 
 ```text
-Machine Learning & AI     ████████████████████░░░░   85
-Python                    ████████████████████░░░░   85
-HTML / CSS                ████████████████████░░░░   85
-React / MERN              ███████████████████░░░░░   80
-Java & DSA                █████████████████░░░░░░░   72
-C++                       █████████████████░░░░░░░   72
-Data Science              ████████████████░░░░░░░░   70
-Cloud                     ████████████░░░░░░░░░░░░   57
+MACHINE LEARNING & AI     ████████████████████░░░░  85
+PYTHON                    ████████████████████░░░░  85
+HTML / CSS                ████████████████████░░░░  85
+REACT / MERN              ███████████████████░░░░░  80
+JAVA & DSA                █████████████████░░░░░░░  72
+C++                       █████████████████░░░░░░░  72
+DATA SCIENCE              ████████████████░░░░░░░░  70
+CLOUD                     ████████████░░░░░░░░░░░░  57
 ```
 
-<p align="right"><a href="#">↑ top</a></p>
+<sub>PERSONAL SELF-ASSESSMENT / NOT FORMAL CERTIFICATION SCORES</sub>
 
 ---
-
-## `04` &nbsp; TERMINAL
-
-```bash
-karan@portfolio:~$ help
-commands
-  about     who I am
-  skills    what I work with
-  projects  what I'm building
-  links     everywhere I exist
-  contact   how to reach me
-
-karan@portfolio:~$ whoami
-karan — building intelligent systems that ship.
-
-karan@portfolio:~$ projects
-01  The Bug Miner  — AI-powered bug tracking and mining      [active]
-02  School_ERM     — AI-powered school management platform   [in progress]
-
-karan@portfolio:~$ contact
-email     karanpraja6@gmail.com
-linkedin  /in/karan-prajapati-a4809925a
-status    open_to_work=true
-
-karan@portfolio:~$ sudo hire karan
-Great idea. → karanpraja6@gmail.com
-```
-
-> Want the real thing? The [**live site**](https://karanxnandkishore01.github.io/K1Prajapati/) has a working interactive terminal.
-
-<p align="right"><a href="#">↑ top</a></p>
-
----
-
-## `05` &nbsp; DATA
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KaranXNandkishore01&show_icons=true&hide_border=false&border_color=000000&border_radius=0&bg_color=FFFFFF&title_color=E30613&icon_color=E30613&text_color=000000&count_private=true&include_all_commits=true" width="49%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranXNandkishore01&layout=compact&hide_border=false&border_color=000000&border_radius=0&bg_color=FFFFFF&title_color=E30613&text_color=000000&langs_count=8" width="49%" alt="Top languages" />
+# 03 / THE TERMINAL
 
-<img src="https://streak-stats.demolab.com/?user=KaranXNandkishore01&hide_border=false&border_radius=0&background=FFFFFF&stroke=000000&ring=E30613&fire=E30613&currStreakNum=000000&currStreakLabel=E30613&sideNums=000000&sideLabels=000000&dates=000000" width="98%" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KaranXNandkishore01&bg_color=FFFFFF&color=000000&line=E30613&point=000000&area=true&area_color=E30613&hide_border=true&radius=0" width="98%" alt="Activity graph" />
+### A DEVELOPER'S PERSPECTIVE.
 
 </div>
 
-[**All repositories ↗**](https://github.com/KaranXNandkishore01?tab=repositories)
+```bash
+┌─────────────────────────────────────────────────────────────┐
+│  KARAN@PORTFOLIO                    SYSTEM STATUS: ACTIVE    │
+└─────────────────────────────────────────────────────────────┘
 
-<p align="right"><a href="#">↑ top</a></p>
+karan@portfolio:~$ whoami
 
----
+  Karan Prajapati
+  AI/ML Engineer · MERN Developer · Creator
 
-## `06` &nbsp; ELSEWHERE
+karan@portfolio:~$ cat /current/mission
 
-| | | |
-|:--|:--|:--|
-| `01` | [**Portfolio**](https://karanxnandkishore01.github.io/K1Prajapati/) | Work |
-| `02` | [**LinkedIn**](https://www.linkedin.com/in/karan-prajapati-a4809925a/) | Work |
-| `03` | [**Stack Overflow**](https://stackoverflow.com/users/26404833/karan-prajapati) | Work |
-| `04` | [**GeeksforGeeks**](https://www.geeksforgeeks.org/user/karanpt61s/) | Work |
-| `05` | [**Behance**](https://www.behance.net/karanprajapati50) | Creative |
-| `06` | [**Medium**](https://medium.com/@karanx1) | Creative |
-| `07` | [**YouTube**](https://www.youtube.com/@dayafterdesk) | Creative |
-| `08` | [**The Visarg Galaxy**](https://sites.google.com/view/thevisarggalaxy/) | Creative |
-| `09` | [**Reddit**](https://www.reddit.com/r/dayafterdesk/) | Community |
-| `10` | [**Discord**](https://discord.gg/YFFNSF5H) | Community |
-| `11` | [**Instagram**](https://www.instagram.com/karan.xii.28/) | Community |
-| `12` | [**Facebook**](https://www.facebook.com/karan.prajapati.600857/) | Community |
+  [01] Build intelligent systems
+  [02] Engineer scalable applications
+  [03] Master algorithms in Java
+  [04] Explore emerging AI technologies
 
-<p align="right"><a href="#">↑ top</a></p>
+karan@portfolio:~$ ls ./projects
 
----
+  The_Bug_Miner/       [ACTIVE]
+  School_ERM/          [IN PROGRESS]
 
-## `07` &nbsp; CONTACT
+karan@portfolio:~$ cat ./learning.txt
+
+  Deep Learning
+  LLMs & RAG
+  MLOps
+  System Design
+
+karan@portfolio:~$ contact --email
+
+  karanpraja6@gmail.com
+
+karan@portfolio:~$ sudo hire karan
+
+  ACCESS GRANTED.
+  → Let's build something meaningful.
+```
 
 <div align="center">
 
-# Let's build<br/>something.
+<a href="https://karanxnandkishore01.github.io/K1Prajapati/">
+<img src="https://img.shields.io/badge/OPEN%20INTERACTIVE%20PORTFOLIO-E30613?style=for-the-badge&labelColor=000000" alt="Open portfolio"/>
+</a>
 
-<a href="mailto:karanpraja6@gmail.com"><img src="https://img.shields.io/badge/EMAIL-karanpraja6%40gmail.com-E30613?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/karan-prajapati-a4809925a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://karanxnandkishore01.github.io/K1Prajapati/"><img src="https://img.shields.io/badge/LIVE%20SITE-VISIT-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live site" /></a>
+<sub>THE ACTUAL PORTFOLIO FEATURES AN INTERACTIVE TERMINAL.</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+# 04 / GITHUB ANALYTICS
+
+### EVERY COMMIT TELLS A STORY.
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=KaranXNandkishore01&show_icons=true&hide_border=true&border_radius=0&bg_color=FFFFFF&title_color=E30613&icon_color=E30613&text_color=000000&count_private=true&include_all_commits=true" width="49%" alt="GitHub statistics"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranXNandkishore01&layout=compact&hide_border=true&border_radius=0&bg_color=FFFFFF&title_color=E30613&text_color=000000&langs_count=8" width="49%" alt="Top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=KaranXNandkishore01&hide_border=true&border_radius=0&background=FFFFFF&stroke=000000&ring=E30613&fire=E30613&currStreakNum=000000&currStreakLabel=E30613&sideNums=000000&sideLabels=000000&dates=000000" width="98%" alt="Contribution streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KaranXNandkishore01&bg_color=FFFFFF&color=000000&line=E30613&point=000000&area=true&area_color=E30613&hide_border=true&radius=0" width="98%" alt="Activity graph"/>
+
+<br/>
+
+<a href="https://github.com/KaranXNandkishore01?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-E30613?style=for-the-badge&labelColor=000000" alt="Repositories"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+# 05 / THE NETWORK
+
+### DIFFERENT PLATFORMS. ONE CREATIVE MIND.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / PROFESSIONAL
+
+**[PORTFOLIO ↗](https://karanxnandkishore01.github.io/K1Prajapati/)**
+
+Projects · Resume · Case Studies
+
+**[LINKEDIN ↗](https://www.linkedin.com/in/karan-prajapati-a4809925a/)**
+
+Professional Network
+
+**[STACK OVERFLOW ↗](https://stackoverflow.com/users/26404833/karan-prajapati)**
+
+Developer Community
+
+**[GEEKSFORGEEKS ↗](https://www.geeksforgeeks.org/user/karanpt61s/)**
+
+DSA Practice
+
+**[GITHUB ↗](https://github.com/KaranXNandkishore01)**
+
+Code · Repositories · Open Source
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / CREATIVE
+
+**[BEHANCE ↗](https://www.behance.net/karanprajapati50)**
+
+Graphic Design · Visual Work
+
+**[MEDIUM ↗](https://medium.com/@karanx1)**
+
+Technology · Development · Ideas
+
+**[YOUTUBE ↗](https://www.youtube.com/@dayafterdesk)**
+
+DayAfterDesk · Creative Content
+
+**[THE VISARG GALAXY ↗](https://sites.google.com/view/thevisarggalaxy/)**
+
+Technology & Creative Studio
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / COMMUNITY
+
+**[REDDIT ↗](https://www.reddit.com/r/dayafterdesk/)**
+
+r/dayafterdesk
+
+**[DISCORD ↗](https://discord.gg/YFFNSF5H)**
+
+Community Server
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / SOCIAL
+
+**[INSTAGRAM ↗](https://www.instagram.com/karan.xii.28/)**
+
+@karan.xii.28
+
+**[FACEBOOK ↗](https://www.facebook.com/karan.prajapati.600857/)**
+
+Personal
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# 06 / THE ROADMAP
+
+### PROGRESS IS A DIRECTION, NOT A DESTINATION.
+
+</div>
+
+<table>
+<tr>
+<th align="left">01 / NOW</th>
+<th align="left">02 / NEXT</th>
+<th align="left">03 / LATER</th>
+</tr>
+<tr>
+<td valign="top">
+
+- Develop School_ERM
+- Advance The Bug Miner
+- Practise Java DSA
+- Explore LLMs & RAG
+
+</td>
+<td valign="top">
+
+- Production ML deployment
+- AWS certification
+- AI/ML internship
+- Build intelligent products
+
+</td>
+<td valign="top">
+
+- Open-source contributions
+- Advanced MLOps
+- System Design
+- Scalable AI systems
+
+</td>
+</tr>
+</table>
+
+> **THE OBJECTIVE**
+>
+> Move from building functional applications to engineering reliable, intelligent and scalable products.
+
+---
+
+<div align="center">
+
+# 07 / OPEN FOR WHAT'S NEXT.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=1000&color=E30613&center=true&vCenter=true&width=650&height=40&lines=LET'S+BUILD+SOMETHING+MEANINGFUL.;HAVE+AN+INTERESTING+PROBLEM%3F;LET'S+ENGINEER+THE+SOLUTION." alt="Let's build something"/>
+
+**RECRUITERS / DEVELOPERS / FOUNDERS / DESIGNERS / OPEN-SOURCE MAINTAINERS**
+
+<br/>
+
+Interested in:
+
+`AI / ML ENGINEERING` &nbsp; `FULL STACK DEVELOPMENT`
+
+`RESEARCH & DEVELOPMENT` &nbsp; `PRODUCT BUILDING`
+
+`OPEN SOURCE` &nbsp; `CREATIVE TECHNOLOGY`
+
+<br/>
+
+<a href="mailto:karanpraja6@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL%20ME-E30613?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/karan-prajapati-a4809925a/">
+<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://karanxnandkishore01.github.io/K1Prajapati/">
+<img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-E30613?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=000000" alt="Portfolio"/>
+</a>
+
+<br/><br/>
 
 ```python
 while alive:
     learn()
     build()
+    create()
     ship()
 ```
 
-<sub>KARAN PRAJAPATI &nbsp;/&nbsp; INDIA &nbsp;/&nbsp; 2026</sub>
+<br/>
+
+# KARAN PRAJAPATI<span style="color:#E30613">.</span>
+
+**ENGINEERING INTELLIGENCE. BUILDING WHAT'S NEXT.**
+
+<sub>INDIA &nbsp; / &nbsp; AI / ML &nbsp; / &nbsp; MERN &nbsp; / &nbsp; JAVA DSA &nbsp; / &nbsp; 2026</sub>
+
+<br/>
+
+<sub>DESIGNED WITH INTENT. BUILT WITH CURIOSITY.</sub>
+
+<br/>
+
+<a href="#-">
+<img src="https://img.shields.io/badge/BACK%20TO%20TOP-000000?style=for-the-badge&labelColor=000000" alt="Back to top"/>
+</a>
 
 </div>
