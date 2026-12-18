@@ -22,6 +22,19 @@
 </a>
 
 <br/><br/>
+<!-- ORIGINAL SOCIAL MEDIA ICONS -->
+<a href="https://www.linkedin.com/in/karan-prajapati-a4809925a/"><img src="https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/KaranXNandkishore01"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://stackoverflow.com/users/26404833/karan-prajapati"><img src="https://img.shields.io/badge/-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+<a href="https://www.geeksforgeeks.org/user/karanpt61s/"><img src="https://img.shields.io/badge/-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+<a href="https://www.behance.net/karanprajapati50"><img src="https://img.shields.io/badge/-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+<a href="https://medium.com/@karanx1"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://www.youtube.com/@dayafterdesk"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.reddit.com/r/dayafterdesk/"><img src="https://img.shields.io/badge/-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/></a>
+<a href="https://discord.gg/YFFNSF5H"><img src="https://img.shields.io/badge/-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+<a href="https://www.instagram.com/karan.xii.28/"><img src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.facebook.com/karan.prajapati.600857/"><img src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/●-OPEN%20TO%20INTERNSHIPS-E30613?style=flat-square&labelColor=000000"/>
 <img src="https://img.shields.io/badge/BASED%20IN-INDIA-000000?style=flat-square"/>
