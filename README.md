@@ -2,43 +2,43 @@
 
 <!-- ═══════════════════ HERO / IDENTITY ═══════════════════ -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2800&pause=900&color=E30613&center=true&vCenter=true&width=750&height=30&lines=PORTFOLIO+%2F+ENGINEERING+%2F+2026;ARTIFICIAL+INTELLIGENCE+%2F+FULL+STACK;DESIGNING+SYSTEMS.+BUILDING+THE+FUTURE." alt="Introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=13&duration=2800&pause=900&color=0969DA&center=true&vCenter=true&width=750&height=30&lines=PORTFOLIO+%2F+ENGINEERING+%2F+2026;ARTIFICIAL+INTELLIGENCE+%2F+FULL+STACK;DESIGNING+SYSTEMS.+BUILDING+THE+FUTURE." alt="Introduction"/>
 
 <br/>
 
-# KARAN<br/>PRAJAPATI<span style="color:#E30613">.</span>
+# KARAN<br/>PRAJAPATI<span style="color:#0969DA">.</span>
 
-### ENGINEER / CREATOR / PROBLEM SOLVER
+### AI / ML ENGINEER · FULL-STACK DEVELOPER · CREATIVE TECHNOLOGIST
 
 **AI / ML ENGINEER** &nbsp;·&nbsp; **MERN DEVELOPER** &nbsp;·&nbsp; **JAVA DSA**
 
 <br/>
 
 <a href="https://karanxnandkishore01.github.io/K1Prajapati/">
-<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-E30613?style=for-the-badge&labelColor=000000" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-0969DA?style=for-the-badge&labelColor=0B1F3A" alt="Portfolio"/>
 </a>
 <a href="mailto:karanpraja6@gmail.com">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-000000?style=for-the-badge&labelColor=000000" alt="Contact"/>
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-0B1F3A?style=for-the-badge&labelColor=0B1F3A" alt="Contact"/>
 </a>
 
 <br/><br/>
 <!-- ORIGINAL SOCIAL MEDIA ICONS -->
-<a href="https://www.linkedin.com/in/karan-prajapati-a4809925a/"><img src="https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/KaranXNandkishore01"><img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://stackoverflow.com/users/26404833/karan-prajapati"><img src="https://img.shields.io/badge/-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
-<a href="https://www.geeksforgeeks.org/user/karanpt61s/"><img src="https://img.shields.io/badge/-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
-<a href="https://www.behance.net/karanprajapati50"><img src="https://img.shields.io/badge/-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
-<a href="https://medium.com/@karanx1"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-<a href="https://www.youtube.com/@dayafterdesk"><img src="https://img.shields.io/badge/-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://www.reddit.com/r/dayafterdesk/"><img src="https://img.shields.io/badge/-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/></a>
-<a href="https://discord.gg/YFFNSF5H"><img src="https://img.shields.io/badge/-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
-<a href="https://www.instagram.com/karan.xii.28/"><img src="https://img.shields.io/badge/-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.facebook.com/karan.prajapati.600857/"><img src="https://img.shields.io/badge/-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.linkedin.com/in/karan-prajapati-a4809925a/"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/KaranXNandkishore01"><img src="https://img.shields.io/badge/-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://stackoverflow.com/users/26404833/karan-prajapati"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+<a href="https://www.geeksforgeeks.org/user/karanpt61s/"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+<a href="https://www.behance.net/karanprajapati50"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+<a href="https://medium.com/@karanx1"><img src="https://img.shields.io/badge/-0B1F3A?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://www.youtube.com/@dayafterdesk"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.reddit.com/r/dayafterdesk/"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/></a>
+<a href="https://discord.gg/YFFNSF5H"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+<a href="https://www.instagram.com/karan.xii.28/"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.facebook.com/karan.prajapati.600857/"><img src="https://img.shields.io/badge/-0969DA?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <br/><br/>
 
-<img src="https://img.shields.io/badge/●-OPEN%20TO%20INTERNSHIPS-E30613?style=flat-square&labelColor=000000"/>
-<img src="https://img.shields.io/badge/BASED%20IN-INDIA-000000?style=flat-square"/>
-<img src="https://komarev.com/ghpvc/?username=KaranXNandkishore01&label=PROFILE%20VIEWS&color=E30613&style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/●-OPEN%20TO%20INTERNSHIPS-0969DA?style=flat-square&labelColor=0B1F3A"/>
+<img src="https://img.shields.io/badge/BASED%20IN-INDIA-0B1F3A?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=KaranXNandkishore01&label=PROFILE%20VIEWS&color=0969DA&style=flat-square&labelColor=0B1F3A"/>
 
 <br/><br/>
 
@@ -130,9 +130,9 @@ I believe technology should not only work. It should solve something meaningful.
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/PROJECT%2001-ACTIVE-E30613?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/PROJECT%2001-ACTIVE-0969DA?style=for-the-badge&labelColor=0B1F3A"/>
 
-# THE BUG MINER<span style="color:#E30613">.</span>
+# THE BUG MINER<span style="color:#0969DA">.</span>
 
 **AI-POWERED BUG TRACKING & MINING**
 
@@ -161,9 +161,9 @@ Solo Architect / Full Stack Developer / ML Engineer
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/PROJECT%2002-IN%20PROGRESS-000000?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/PROJECT%2002-IN%20PROGRESS-0B1F3A?style=for-the-badge&labelColor=0B1F3A"/>
 
-# SCHOOL_ERM<span style="color:#E30613">.</span>
+# SCHOOL_ERM<span style="color:#0969DA">.</span>
 
 **AI-POWERED SCHOOL MANAGEMENT**
 
@@ -208,15 +208,15 @@ flowchart TD
     G --> I
     H --> I
 
-    style A fill:#000000,color:#FFFFFF
-    style B fill:#000000,color:#FFFFFF
-    style C fill:#E30613,color:#FFFFFF
-    style D fill:#E30613,color:#FFFFFF
-    style E fill:#000000,color:#FFFFFF
-    style F fill:#FFFFFF,color:#000000,stroke:#E30613
-    style G fill:#FFFFFF,color:#000000,stroke:#E30613
-    style H fill:#FFFFFF,color:#000000,stroke:#E30613
-    style I fill:#E30613,color:#FFFFFF
+    style A fill:#0B1F3A,color:#FFFFFF
+    style B fill:#0B1F3A,color:#FFFFFF
+    style C fill:#0969DA,color:#FFFFFF
+    style D fill:#0969DA,color:#FFFFFF
+    style E fill:#0B1F3A,color:#FFFFFF
+    style F fill:#FFFFFF,color:#0B1F3A,stroke:#0969DA
+    style G fill:#FFFFFF,color:#0B1F3A,stroke:#0969DA
+    style H fill:#FFFFFF,color:#0B1F3A,stroke:#0969DA
+    style I fill:#0969DA,color:#FFFFFF
 ```
 
 <sub>CONCEPTUAL ARCHITECTURE / SUBJECT TO IMPLEMENTATION CHANGES</sub>
@@ -243,33 +243,33 @@ flowchart TD
 
 ### 01 — ARTIFICIAL INTELLIGENCE
 
-![Python](https://img.shields.io/badge/PYTHON-000000?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TENSORFLOW-E30613?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-000000?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/PANDAS-E30613?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NUMPY-000000?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/JUPYTER-E30613?style=flat-square&logo=jupyter&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-000000?style=flat-square&logo=huggingface&logoColor=white)
-![Kaggle](https://img.shields.io/badge/KAGGLE-E30613?style=flat-square&logo=kaggle&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-0B1F3A?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TENSORFLOW-0969DA?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-0B1F3A?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-0969DA?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-0B1F3A?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/JUPYTER-0969DA?style=flat-square&logo=jupyter&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-0B1F3A?style=flat-square&logo=huggingface&logoColor=white)\n![NLP](https://img.shields.io/badge/NLP-0969DA?style=flat-square&logo=spacy&logoColor=white)
+![Kaggle](https://img.shields.io/badge/KAGGLE-0969DA?style=flat-square&logo=kaggle&logoColor=white)
 
 ### 02 — FULL STACK DEVELOPMENT
 
-![React](https://img.shields.io/badge/REACT-E30613?style=flat-square&logo=react&logoColor=white)
-![Node](https://img.shields.io/badge/NODE.JS-000000?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/EXPRESS-E30613?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MONGODB-000000?style=flat-square&logo=mongodb&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-E30613?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-000000?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E30613?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/REACT-0969DA?style=flat-square&logo=react&logoColor=white)
+![Node](https://img.shields.io/badge/NODE.JS-0B1F3A?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/EXPRESS-0969DA?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-0B1F3A?style=flat-square&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-0969DA?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-0B1F3A?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-0969DA?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-0B1F3A?style=flat-square&logo=css3&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 ### 03 — PROGRAMMING & ALGORITHMS
 
-![Java](https://img.shields.io/badge/JAVA-E30613?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-0969DA?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-0B1F3A?style=flat-square&logo=cplusplus&logoColor=white)
 
 **FOCUS AREAS**
 
@@ -280,17 +280,17 @@ flowchart TD
 
 ### 04 — CLOUD & DEVELOPMENT
 
-![AWS](https://img.shields.io/badge/AWS-000000?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/AZURE-E30613?style=flat-square&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GOOGLE_CLOUD-000000?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E30613?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white)
-![Bash](https://img.shields.io/badge/BASH-E30613?style=flat-square&logo=gnubash&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0B1F3A?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/AZURE-0969DA?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GOOGLE_CLOUD-0B1F3A?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-0969DA?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-0B1F3A?style=flat-square&logo=github&logoColor=white)
+![Bash](https://img.shields.io/badge/BASH-0969DA?style=flat-square&logo=gnubash&logoColor=white)
 
 ### 05 — DESIGN
 
-![Figma](https://img.shields.io/badge/FIGMA-000000?style=flat-square&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/FRAMER-E30613?style=flat-square&logo=framer&logoColor=white)
+![Figma](https://img.shields.io/badge/FIGMA-0B1F3A?style=flat-square&logo=figma&logoColor=white)
+![Framer](https://img.shields.io/badge/FRAMER-0969DA?style=flat-square&logo=framer&logoColor=white)
 
 </td>
 </tr>
@@ -355,7 +355,7 @@ karan@portfolio:~$ cat ./learning.txt
 
   Deep Learning
   LLMs & RAG
-  MLOps
+   MLOps
   System Design
 
 karan@portfolio:~$ contact --email
@@ -371,7 +371,7 @@ karan@portfolio:~$ sudo hire karan
 <div align="center">
 
 <a href="https://karanxnandkishore01.github.io/K1Prajapati/">
-<img src="https://img.shields.io/badge/OPEN%20INTERACTIVE%20PORTFOLIO-E30613?style=for-the-badge&labelColor=000000" alt="Open portfolio"/>
+<img src="https://img.shields.io/badge/OPEN%20INTERACTIVE%20PORTFOLIO-0969DA?style=for-the-badge&labelColor=0B1F3A" alt="Open portfolio"/>
 </a>
 
 <sub>THE ACTUAL PORTFOLIO FEATURES AN INTERACTIVE TERMINAL.</sub>
@@ -390,22 +390,22 @@ karan@portfolio:~$ sudo hire karan
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KaranXNandkishore01&show_icons=true&hide_border=true&border_radius=0&bg_color=FFFFFF&title_color=E30613&icon_color=E30613&text_color=000000&count_private=true&include_all_commits=true" width="49%" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=KaranXNandkishore01&show_icons=true&hide_border=true&border_radius=0&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=0B1F3A&count_private=true&include_all_commits=true" width="49%" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranXNandkishore01&layout=compact&hide_border=true&border_radius=0&bg_color=FFFFFF&title_color=E30613&text_color=000000&langs_count=8" width="49%" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=KaranXNandkishore01&hide_border=true&border_radius=0&background=FFFFFF&stroke=000000&ring=E30613&fire=E30613&currStreakNum=000000&currStreakLabel=E30613&sideNums=000000&sideLabels=000000&dates=000000" width="98%" alt="Contribution streak"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranXNandkishore01&layout=compact&hide_border=true&border_radius=0&bg_color=FFFFFF&title_color=0969DA&text_color=0B1F3A&langs_count=8" width="49%" alt="Top languages"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KaranXNandkishore01&bg_color=FFFFFF&color=000000&line=E30613&point=000000&area=true&area_color=E30613&hide_border=true&radius=0" width="98%" alt="Activity graph"/>
+<img src="https://streak-stats.demolab.com/?user=KaranXNandkishore01&hide_border=true&border_radius=0&background=FFFFFF&stroke=0B1F3A&ring=0969DA&fire=0969DA&currStreakNum=0B1F3A&currStreakLabel=0969DA&sideNums=0B1F3A&sideLabels=0B1F3A&dates=0B1F3A" width="98%" alt="Contribution streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KaranXNandkishore01&bg_color=FFFFFF&color=0B1F3A&line=0969DA&point=0B1F3A&area=true&area_color=0969DA&hide_border=true&radius=0" width="98%" alt="Activity graph"/>
 
 <br/>
 
 <a href="https://github.com/KaranXNandkishore01?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-E30613?style=for-the-badge&labelColor=000000" alt="Repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-0969DA?style=for-the-badge&labelColor=0B1F3A" alt="Repositories"/>
 </a>
 
 </div>
@@ -553,7 +553,7 @@ Personal
 
 # 07 / OPEN FOR WHAT'S NEXT.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=1000&color=E30613&center=true&vCenter=true&width=650&height=40&lines=LET'S+BUILD+SOMETHING+MEANINGFUL.;HAVE+AN+INTERESTING+PROBLEM%3F;LET'S+ENGINEER+THE+SOLUTION." alt="Let's build something"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=1000&color=0969DA&center=true&vCenter=true&width=650&height=40&lines=LET'S+BUILD+SOMETHING+MEANINGFUL.;HAVE+AN+INTERESTING+PROBLEM%3F;LET'S+ENGINEER+THE+SOLUTION." alt="Let's build something"/>
 
 **RECRUITERS / DEVELOPERS / FOUNDERS / DESIGNERS / OPEN-SOURCE MAINTAINERS**
 
@@ -570,13 +570,13 @@ Interested in:
 <br/>
 
 <a href="mailto:karanpraja6@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL%20ME-E30613?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL%20ME-0969DA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1F3A" alt="Email"/>
 </a>
 <a href="https://www.linkedin.com/in/karan-prajapati-a4809925a/">
-<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://karanxnandkishore01.github.io/K1Prajapati/">
-<img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-E30613?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=000000" alt="Portfolio"/>
+<img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-0969DA?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0B1F3A" alt="Portfolio"/>
 </a>
 
 <br/><br/>
@@ -591,7 +591,7 @@ while alive:
 
 <br/>
 
-# KARAN PRAJAPATI<span style="color:#E30613">.</span>
+# KARAN PRAJAPATI<span style="color:#0969DA">.</span>
 
 **ENGINEERING INTELLIGENCE. BUILDING WHAT'S NEXT.**
 
@@ -604,7 +604,7 @@ while alive:
 <br/>
 
 <a href="#-">
-<img src="https://img.shields.io/badge/BACK%20TO%20TOP-000000?style=for-the-badge&labelColor=000000" alt="Back to top"/>
+<img src="https://img.shields.io/badge/BACK%20TO%20TOP-0B1F3A?style=for-the-badge&labelColor=0B1F3A" alt="Back to top"/>
 </a>
 
 </div>
