@@ -16,17 +16,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate snake animation
+      - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: KaranXNandkishore01
-          
-outputs: |
-  dist/github-contribution-grid-snake.svg?color_snake=%2300A6D6&color_dots=%23F0F7FF,%23C7E8FF,%237BC8F0,%230969DA,%230B1F3A
-  dist/github-contribution-grid-snake-dark.svg?color_snake=%2340BFEF&color_dots=%23111B2E,%231C3555,%232E75B6,%2340BFEF,%23A6E8FF
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%2300A6D6&color_dots=%23F0F7FF,%23C7E8FF,%237BC8F0,%230969DA,%230B1F3A
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%2340BFEF&color_dots=%23111B2E,%231C3555,%232E75B6,%2340BFEF,%23A6E8FF
 
-
-      - name: Push snake animation
+      - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
