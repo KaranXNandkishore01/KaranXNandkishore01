@@ -103,7 +103,17 @@ A school management concept connecting administrators, teachers, students and in
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KaranXNandkishore01&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0969DA&icon_color=0969DA&text_color=0B1F3A" height="165" alt="GitHub statistics" />
+
+<h2 align="center">🐍 My Contribution Journey</h2>
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/KaranXNandkishore01/KaranXNandkishore01/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</div>
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranXNandkishore01&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0969DA&text_color=0B1F3A" height="165" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=KaranXNandkishore01&hide_border=true&background=FFFFFF&ring=0969DA&fire=0969DA&currStreakNum=0B1F3A&currStreakLabel=0969DA&sideNums=0B1F3A&sideLabels=0B1F3A&dates=52657A" width="90%" alt="GitHub contribution streak" />
