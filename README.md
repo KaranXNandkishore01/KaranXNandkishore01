@@ -1,14 +1,16 @@
-<!--
-  BANNER SPACE
-  Add your GitHub banner here when ready:
-  <p align="center">
-    <img src="YOUR_BANNER_URL" alt="Karan Prajapati" width="100%" />
-  </p>
--->
+<div align="center">
+  <img
+    src="./assets/karan-banner.png"
+    alt="Karan Prajapati - AI Full-Stack Creative Developer"
+    width="100%"
+  />
+</div>
+
+<br/>
 
 <div align="center">
 
-# Karan Prajapati
+<!-- # Karan Prajapati -->
 
 ### AI/ML Engineer · MERN Full-Stack Developer · Creative Technologist
 
