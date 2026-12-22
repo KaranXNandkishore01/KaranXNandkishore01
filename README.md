@@ -106,7 +106,7 @@ A school management concept connecting administrators, teachers, students and in
 <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranXNandkishore01&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0969DA&text_color=0B1F3A" height="165" alt="Top languages" /> -->
 
 
-<h2 align="center">🐍 My Contribution Journey</h2>
+<h2 align="center">💌 My Contribution Journey</h2>
 
 <p align="center">
   <picture>
